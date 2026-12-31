@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#000;overflow:hidden}
+body{font-family:"Segoe UI",Roboto,Arial,sans-serif;color:#fff;-webkit-font-smoothing:antialiased;user-select:none}
+
+#frame{position:absolute;left:50%;top:50%;width:1080px;height:1920px;transform-origin:center center;background:#000;overflow:hidden}
+#stage{position:absolute;inset:0;width:1080px;height:1920px;display:block}
+
+/* ---------- HUD ---------- */
+#hud{position:fixed;right:14px;bottom:14px;display:flex;gap:8px;z-index:50;transition:opacity .35s}
+#hud.dim{opacity:.18}
+#hud:hover{opacity:1}
+#hud button{background:rgba(20,24,30,.82);color:#e8edf2;border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:8px 13px;font-size:13px;cursor:pointer;font-family:inherit;backdrop-filter:blur(6px)}
+#hud button:hover{background:rgba(40,48,60,.95)}
